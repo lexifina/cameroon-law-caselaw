@@ -1,4 +1,4 @@
-# Cameroun : décisions de justice (privé)
+# Cameroun : décisions de justice
 
 Décisions de justice relatives au Cameroun, une par fichier : `<juridiction>/<année>/<date>-<numéro>.md`. Un commit par
 décision, daté à midi (Africa/Douala) du jour de la décision ; trailers `Decided`, `Court`, `Source`, `Source-status`.
