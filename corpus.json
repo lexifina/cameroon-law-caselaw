@@ -1,7 +1,7 @@
 {
   "path": "cameroon/national/caselaw",
-  "name": "Case law: Cameroun : décisions de justice (privé)",
-  "language": "en",
+  "name": "Cameroun : décisions de justice",
+  "language": "fr",
   "kind": "judgments",
   "history": "in-force",
   "in_force_trailer": "Decided",
